@@ -1,0 +1,2367 @@
+﻿<CountryConfig xmlns="http://euromod.com/CountryConfig.xsd">
+  <Country>
+    <ID>3FD74576-2E77-485C-9420-0A1A4C5114CB</ID>
+    <Name>Marginal Tax Rates</Name>
+    <ShortName>MTR</ShortName>
+    <System>
+      <ID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</ID>
+      <Name>MTR</Name>
+      <CountryID>3FD74576-2E77-485C-9420-0A1A4C5114CB</CountryID>
+      <CurrencyOutput>euro</CurrencyOutput>
+      <CurrencyParam>euro</CurrencyParam>
+      <ExchangeRateEuro>1</ExchangeRateEuro>
+      <HeadDefInc>ils_OrigY</HeadDefInc>
+      <Private>no</Private>
+      <Order>2</Order>
+      <Policy>
+        <ID>12E9E634-BA4B-407B-A9E6-0E5E61803093</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <ReferencePolID />
+        <Name>ao_control_MTR</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: ADD-ON CONTROL]]></Comment>
+        <Order>1</Order>
+        <Switch>on</Switch>
+        <Function>
+          <ID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Applic</Name>
+          <Comment><![CDATA[DETERMINE TO WHICH SYSTEMS APPLICABLE]]></Comment>
+          <Order>1</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>460C7A7A-344E-44DA-B7E2-A5DB2F0E77CC</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>description</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[Marginal Tax Rate Calculations]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>12d73f5e-884b-45a8-810a-29c1d30ac893</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[ec_20*]]></Value>
+            <Order>13</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>bc551f21-0f00-45ed-b63c-ab0b1b20fdf3</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[mx_20**]]></Value>
+            <Order>19</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>0a93890a-8762-4261-817d-5e61c1df2a2f</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[ve_20**]]></Value>
+            <Order>18</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>6608e617-f9ad-4009-81ed-57080f9e2037</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[uy_20**]]></Value>
+            <Order>17</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>45de0aea-4ad0-4853-bc12-7c58f3c72296</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[co_20**]]></Value>
+            <Order>16</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>5c6b46ca-024a-4d99-b3e3-4dd629323e5e</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[bo_20**]]></Value>
+            <Order>15</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>d940446d-19c4-43af-988a-fc3ef7c56639</ID>
+            <FunctionID>D64A6E6F-38DF-4C6A-A1E1-DED192CAD7A0</FunctionID>
+            <Name>Sys</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[ar_20**]]></Value>
+            <Order>14</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>A8C0389E-483D-4582-B695-1F22AC37049D</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Pol</Name>
+          <Comment><![CDATA[ADD POLICY: preparations for marginal tax rate calculations]]></Comment>
+          <Order>2</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>BE036451-1E0A-4EE1-9D16-82B97442CA4B</ID>
+            <FunctionID>A8C0389E-483D-4582-B695-1F22AC37049D</FunctionID>
+            <Name>pol_name</Name>
+            <Comment><![CDATA[store initial values, define loops etc]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>9310C252-A8D1-41C9-B00B-A92DE63B345C</ID>
+            <FunctionID>A8C0389E-483D-4582-B695-1F22AC37049D</FunctionID>
+            <Name>insert_after_pol</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>52534E9D-D288-4959-8C8F-EE39510B1880</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Pol</Name>
+          <Comment><![CDATA[ADD POLICY: preparations for marginal tax rate calculations]]></Comment>
+          <Order>3</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>44180790-ADC8-4CE5-B584-E142EF4BC74B</ID>
+            <FunctionID>52534E9D-D288-4959-8C8F-EE39510B1880</FunctionID>
+            <Name>pol_name</Name>
+            <Comment><![CDATA[store initial values, define loops etc]]></Comment>
+            <Value><![CDATA[MTR_PREP]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>6451193D-3538-450E-ABB4-F328E42B7CCC</ID>
+            <FunctionID>52534E9D-D288-4959-8C8F-EE39510B1880</FunctionID>
+            <Name>Insert_After_Pol</Name>
+            <Comment><![CDATA[(IT: tax evasion correction has to be done first)]]></Comment>
+            <Value><![CDATA[neg_=cc=]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>C8EEDB05-07ED-4A41-B45D-1274F713593D</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Pol</Name>
+          <Comment><![CDATA[ADD POLICY: initialisations for marginal tax rate calculations]]></Comment>
+          <Order>4</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>ED323419-7318-4376-B853-54884B98DC15</ID>
+            <FunctionID>C8EEDB05-07ED-4A41-B45D-1274F713593D</FunctionID>
+            <Name>pol_name</Name>
+            <Comment><![CDATA[e.g. adjust earnings]]></Comment>
+            <Value><![CDATA[MTR_INIT]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F5DC7CCF-DEFF-4B17-9163-9DD4F113E4B6</ID>
+            <FunctionID>C8EEDB05-07ED-4A41-B45D-1274F713593D</FunctionID>
+            <Name>insert_after_pol</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[MTR_PREP]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>01D469B5-DD60-46D7-AE32-ACF75ED93F62</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Pol</Name>
+          <Comment><![CDATA[ADD POLICY: store each iteration's results for marginal tax rate calculations]]></Comment>
+          <Order>5</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>64CA003A-D3C1-43E0-BD3B-1B7656318AC1</ID>
+            <FunctionID>01D469B5-DD60-46D7-AE32-ACF75ED93F62</FunctionID>
+            <Name>pol_name</Name>
+            <Comment><![CDATA[i.e. end of loops; restore ils_earns components]]></Comment>
+            <Value><![CDATA[MTR_STORE]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>ED30DA2B-80A9-4B0E-8425-48EDD12BAD23</ID>
+            <FunctionID>01D469B5-DD60-46D7-AE32-ACF75ED93F62</FunctionID>
+            <Name>insert_after_pol</Name>
+            <Comment><![CDATA[note that inserted *after* standard output policy]]></Comment>
+            <Value><![CDATA[output_std_=cc=]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>1A2C84D3-2801-42D9-AF49-A0B9D577019E</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Pol</Name>
+          <Comment><![CDATA[ADD POLICY: calculation of marginal tax rates]]></Comment>
+          <Order>6</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>6F5809E5-2443-4C54-A675-3170453E9D58</ID>
+            <FunctionID>1A2C84D3-2801-42D9-AF49-A0B9D577019E</FunctionID>
+            <Name>pol_name</Name>
+            <Comment><![CDATA[calculate indicators and output selected variables]]></Comment>
+            <Value><![CDATA[MTR_CALC]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>7874866B-30C7-42B4-B862-BAB470D41CC9</ID>
+            <FunctionID>1A2C84D3-2801-42D9-AF49-A0B9D577019E</FunctionID>
+            <Name>insert_after_pol</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[MTR_STORE]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>81FDCC0E-F604-4DF2-9CCC-A2C55A3389E7</ID>
+          <PolicyID>12E9E634-BA4B-407B-A9E6-0E5E61803093</PolicyID>
+          <Name>AddOn_Par</Name>
+          <Comment><![CDATA[MODIFY STANDARD OUTPUT POLICY]]></Comment>
+          <Order>7</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>239BAEBB-D046-4D3F-A60C-17B67CA81A93</ID>
+            <FunctionID>81FDCC0E-F604-4DF2-9CCC-A2C55A3389E7</FunctionID>
+            <Name>insert_func</Name>
+            <Comment><![CDATA[i.e. name of policy (sheet) and function row (by green numbers)]]></Comment>
+            <Value><![CDATA[output_std_=cc=_#1]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>289BE7DE-0EFF-4013-92BE-DCF57DA0FCDB</ID>
+            <FunctionID>81FDCC0E-F604-4DF2-9CCC-A2C55A3389E7</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[new parameter (i.e. produce standard output only for the baseline)]]></Comment>
+            <Value><![CDATA[{loopcount_base=1}]]></Value>
+            <Order>3</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+      </Policy>
+      <Policy>
+        <ID>EF830B96-9C18-41A9-8989-43B61FA41B38</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <ReferencePolID />
+        <Name>MTR_PREP</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: preparations for marginal tax rate calculations]]></Comment>
+        <Order>3</Order>
+        <Switch>on</Switch>
+        <Function>
+          <ID>E52DA9BC-0A9A-4F8A-984B-00E4243D9121</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>DefConst</Name>
+          <Comment><![CDATA[define constants]]></Comment>
+          <Order>1</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>F49C72A2-4B0B-4C8A-A542-222C6E48C8FB</ID>
+            <FunctionID>E52DA9BC-0A9A-4F8A-984B-00E4243D9121</FunctionID>
+            <Name>$MARGIN</Name>
+            <Comment><![CDATA[change margin if required; increase income by x%/100 (see sheet: config); ]]></Comment>
+            <Value><![CDATA[0.03]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group>1</Group>
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>184CA796-38F1-492B-A5A3-50A1A977601F</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>DefTu</Name>
+          <Comment><![CDATA[define hh unit (to ensure exists)]]></Comment>
+          <Order>2</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>A61AA5B6-6E9D-404A-8C58-81EFE9617B4C</ID>
+            <FunctionID>184CA796-38F1-492B-A5A3-50A1A977601F</FunctionID>
+            <Name>name</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>FDF7EA75-33BA-4EB0-81BB-B634F57512F1</ID>
+            <FunctionID>184CA796-38F1-492B-A5A3-50A1A977601F</FunctionID>
+            <Name>type</Name>
+            <Comment><![CDATA[comprises of all household members]]></Comment>
+            <Value><![CDATA[HH]]></Value>
+            <Order>2</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>6AC71478-894F-4380-8D5F-70236CC5E257</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[country-specific adjustments]]></Comment>
+          <Order>4</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>BCC9D532-9CA3-4132-95E6-526AC8104B18</ID>
+            <FunctionID>6AC71478-894F-4380-8D5F-70236CC5E257</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[SK: store reported losses]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>754AB67F-FF93-48A9-B390-FB358B5F4CA0</ID>
+            <FunctionID>6AC71478-894F-4380-8D5F-70236CC5E257</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[FI: total self-employment income]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>58680DE0-0159-47F7-A314-C41BD93AB61F</ID>
+            <FunctionID>6AC71478-894F-4380-8D5F-70236CC5E257</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>51E3230D-2024-4942-B953-B07A5440C949</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>Store</Name>
+          <Comment><![CDATA[STORE initial values (of input variables)]]></Comment>
+          <Order>6</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>1A6E75D8-A634-45F7-99B9-9D92626114FE</ID>
+            <FunctionID>51E3230D-2024-4942-B953-B07A5440C949</FunctionID>
+            <Name>postfix</Name>
+            <Comment><![CDATA[ils_earns and its components are stored as x_backup]]></Comment>
+            <Value><![CDATA[backup]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>21178696-5BB4-40FB-97AC-4DE48DF035A3</ID>
+            <FunctionID>51E3230D-2024-4942-B953-B07A5440C949</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[(i.e. ils_earns_backup, yem_backup, yse_backup)]]></Comment>
+            <Value><![CDATA[ils_earns]]></Value>
+            <Order>2</Order>
+            <ValueType>incomelist</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>45D98AE1-4839-492B-8C1C-6799E9C4D7A8</ID>
+            <FunctionID>51E3230D-2024-4942-B953-B07A5440C949</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[PL: yem]]></Comment>
+            <Value><![CDATA[yem]]></Value>
+            <Order>3</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C04D7F82-95D9-4C7A-9819-354BDEF44142</ID>
+            <FunctionID>51E3230D-2024-4942-B953-B07A5440C949</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[SK: gross self-empl profit]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>5A46E722-D158-48A0-A28B-D6F02DFBA3B1</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>Loop</Name>
+          <Comment><![CDATA[DEFINE primary loop over tax-ben calculations]]></Comment>
+          <Order>7</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>A454C82E-651F-48CC-87B6-DABDC1F2813C</ID>
+            <FunctionID>5A46E722-D158-48A0-A28B-D6F02DFBA3B1</FunctionID>
+            <Name>num_iterations</Name>
+            <Comment><![CDATA[1st iteration: standard tax-ben calculations]]></Comment>
+            <Value><![CDATA[2]]></Value>
+            <Order>1</Order>
+            <ValueType>amount</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>B7DECB5C-B1BA-4631-AF29-1FA7CC33E89D</ID>
+            <FunctionID>5A46E722-D158-48A0-A28B-D6F02DFBA3B1</FunctionID>
+            <Name>loop_id</Name>
+            <Comment><![CDATA[2nd iteration: tax-ben calculations with marginally increased income]]></Comment>
+            <Value><![CDATA[base]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>72FC1794-B60B-4839-A8D4-72A82826BB22</ID>
+            <FunctionID>5A46E722-D158-48A0-A28B-D6F02DFBA3B1</FunctionID>
+            <Name>start_after_pol</Name>
+            <Comment><![CDATA[loops over whole tax-benefit system including MTR_INIT and MTR_STORE]]></Comment>
+            <Value><![CDATA[mtr_prep]]></Value>
+            <Order>3</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>466A02A6-944B-4EA3-ACCD-19A6F3957A69</ID>
+            <FunctionID>5A46E722-D158-48A0-A28B-D6F02DFBA3B1</FunctionID>
+            <Name>stop_before_pol</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtr_calc]]></Value>
+            <Order>4</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>UnitLoop</Name>
+          <Comment><![CDATA[DEFINE secondary loop over household members]]></Comment>
+          <Order>8</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>3EEB1C7F-FAFC-486F-8395-8FE4433CECEB</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[loop is only carried out in the 2nd iteration of BASE-loop]]></Comment>
+            <Value><![CDATA[{loopcount_base=2}]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2664CEB6-0DBB-47EC-A48E-E50DE82957AE</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>elig_unit</Name>
+            <Comment><![CDATA[loop iterates as often over household as there are persons]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>2</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>26E53F2F-BE8D-4448-A7B0-AA57E934CC6D</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>elig_unit_cond</Name>
+            <Comment><![CDATA[… with positive income as defined by ils_earns]]></Comment>
+            <Value><![CDATA[{ils_earns>0}]]></Value>
+            <Order>3</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F28BA8DF-22D2-46B3-ACB0-8FD33565EBFE</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>loop_id</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtr]]></Value>
+            <Order>4</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>79F5442F-5974-48A3-A261-EB6B98B67344</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>first_pol</Name>
+            <Comment><![CDATA[loops over whole tax-benefit system including MTR_INIT and MTR_STORE]]></Comment>
+            <Value><![CDATA[mtr_init]]></Value>
+            <Order>5</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F620614E-BF34-4786-983A-335B671582D2</ID>
+            <FunctionID>B00F2FF1-50DD-4449-A843-9F296EBF9A32</FunctionID>
+            <Name>last_pol</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtr_store]]></Value>
+            <Order>6</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>076d0430-f599-43ea-a7f5-9926d0a5ccd6</ID>
+          <PolicyID>EF830B96-9C18-41A9-8989-43B61FA41B38</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[country-specific adjustments]]></Comment>
+          <PrivateComment>""</PrivateComment>
+          <Order>5</Order>
+          <Switch>n/a</Switch>
+          <Private />
+          <Color>-1</Color>
+          <Parameter>
+            <ID>72488878-7b89-4897-82d5-61bf7b5a8938</ID>
+            <FunctionID>076d0430-f599-43ea-a7f5-9926d0a5ccd6</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[SK: store reported losses]]></Comment>
+            <PrivateComment>""</PrivateComment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>2729d41a-9635-44f8-aa29-191717a26e6a</ID>
+            <FunctionID>076d0430-f599-43ea-a7f5-9926d0a5ccd6</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[FI: total self-employment income]]></Comment>
+            <PrivateComment>""</PrivateComment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>96b6c8f1-9898-4706-9238-ef08f2bf6ecf</ID>
+            <FunctionID>076d0430-f599-43ea-a7f5-9926d0a5ccd6</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment>""</PrivateComment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+        </Function>
+      </Policy>
+      <Policy>
+        <ID>343958C6-6393-4E7A-A006-A323D31E0E84</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <ReferencePolID />
+        <Name>MTR_INIT</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: initialisations for marginal tax rate calculations]]></Comment>
+        <Order>4</Order>
+        <Switch>on</Switch>
+        <Function>
+          <ID>0E6D5878-2BAA-4C1B-8B44-C1F177D2BCA1</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>IlVarOp</Name>
+          <Comment><![CDATA[modify earnings]]></Comment>
+          <Order>1</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>A455D834-01DA-4F75-9005-687B007202CC</ID>
+            <FunctionID>0E6D5878-2BAA-4C1B-8B44-C1F177D2BCA1</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[… to increase it for the following tax-ben calc. where appropriate]]></Comment>
+            <Value><![CDATA[{loopcount_base=2}]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>BF2B11F8-9EEB-42A4-9DE9-75BA5E4A89C2</ID>
+            <FunctionID>0E6D5878-2BAA-4C1B-8B44-C1F177D2BCA1</FunctionID>
+            <Name>operator_il</Name>
+            <Comment><![CDATA[i.e. increase only in 2nd iteration of the primary loop, increase only for]]></Comment>
+            <Value><![CDATA[ils_earns]]></Value>
+            <Order>2</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>9D45BA89-C98E-4226-8898-03AEBA95DBBF</ID>
+            <FunctionID>0E6D5878-2BAA-4C1B-8B44-C1F177D2BCA1</FunctionID>
+            <Name>operand</Name>
+            <Comment><![CDATA[one person in time within each household]]></Comment>
+            <Value><![CDATA[1+(IsCurElig_mtr*$MARGIN)]]></Value>
+            <Order>3</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>E4F0BA3F-BD3B-4330-ACB1-4D96BB0A35B2</ID>
+            <FunctionID>0E6D5878-2BAA-4C1B-8B44-C1F177D2BCA1</FunctionID>
+            <Name>sel_var</Name>
+            <Comment><![CDATA[increase the main component of ils_earns]]></Comment>
+            <Value><![CDATA[all]]></Value>
+            <Order>4</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>2CDB14DB-A456-4C85-8B17-396A1EC3D3F5</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[country-specific adjustments]]></Comment>
+          <Order>2</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>4EAC3EB3-61BC-424D-8F7D-961E441F28E6</ID>
+            <FunctionID>2CDB14DB-A456-4C85-8B17-396A1EC3D3F5</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[make sure that yem is still the sum of its components]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>56F8D117-64E8-49A7-9346-8C60AD6201E2</ID>
+            <FunctionID>2CDB14DB-A456-4C85-8B17-396A1EC3D3F5</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>298B8A14-8E9C-49DD-B76E-91F9AD6C4DFE</ID>
+            <FunctionID>2CDB14DB-A456-4C85-8B17-396A1EC3D3F5</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>9B42AFEA-6933-48DE-9124-EC4398AE41D0</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[country-specific adjustments]]></Comment>
+          <Order>3</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>F598EC8B-2620-4728-952B-D6A3E096D5D1</ID>
+            <FunctionID>9B42AFEA-6933-48DE-9124-EC4398AE41D0</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[make sure yse is still the sum of its components]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C4A706EF-5533-4022-A016-B464E0DF8F64</ID>
+            <FunctionID>9B42AFEA-6933-48DE-9124-EC4398AE41D0</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>491DE03D-A472-4F35-B7E9-BDA64268DC4C</ID>
+            <FunctionID>9B42AFEA-6933-48DE-9124-EC4398AE41D0</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>50F8214E-13E4-4AFE-AC42-A3263D0A2E44</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>ChangeParam</Name>
+          <Comment><![CDATA[switch off specific policies (if required)]]></Comment>
+          <Order>5</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>35ED86BA-C6A5-4FB5-8C66-3D7B0749DD02</ID>
+            <FunctionID>50F8214E-13E4-4AFE-AC42-A3263D0A2E44</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[if required switch off policies that shouldn't be rerun]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>6E1F7741-B236-471B-9870-7519989C6EEA</ID>
+            <FunctionID>50F8214E-13E4-4AFE-AC42-A3263D0A2E44</FunctionID>
+            <Name>param_id</Name>
+            <Comment><![CDATA[(e.g. for performance reasons, Simpleland's child benefit, which is ]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>C518AC9D-B65A-479E-93A9-68B6E0474244</ID>
+            <FunctionID>50F8214E-13E4-4AFE-AC42-A3263D0A2E44</FunctionID>
+            <Name>param_condval</Name>
+            <Comment><![CDATA[independent of income, may be run only once)]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>4353B8BB-8F84-4736-B143-C86558C8E29A</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>UpdateTu</Name>
+          <Comment><![CDATA[UPDATE assessment units (if required)]]></Comment>
+          <Order>7</Order>
+          <Switch>off</Switch>
+          <Parameter>
+            <ID>523BF2FB-2EA0-47CB-B9E2-C41516CD6EF4</ID>
+            <FunctionID>4353B8BB-8F84-4736-B143-C86558C8E29A</FunctionID>
+            <Name>update_all</Name>
+            <Comment><![CDATA[if required update assessment units (take account of changed income)]]></Comment>
+            <Value><![CDATA[yes]]></Value>
+            <Order>1</Order>
+            <ValueType>yes/no</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>5f1f002e-d8a5-4f29-92bc-c9577b818ec2</ID>
+          <PolicyID>343958C6-6393-4E7A-A006-A323D31E0E84</PolicyID>
+          <Name>ChangeParam</Name>
+          <Comment><![CDATA[]]></Comment>
+          <PrivateComment />
+          <Order>6</Order>
+          <Switch>n/a</Switch>
+          <Private>no</Private>
+          <Color>-1</Color>
+          <Parameter>
+            <ID>94126adf-301b-4a07-bf13-d66cb91cd922</ID>
+            <FunctionID>5f1f002e-d8a5-4f29-92bc-c9577b818ec2</FunctionID>
+            <Name>Param_Id</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>f5fbbfa3-90bb-4efd-88b2-11505c7937bf</ID>
+            <FunctionID>5f1f002e-d8a5-4f29-92bc-c9577b818ec2</FunctionID>
+            <Name>Param_CondVal</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>13aaff50-02b7-43e3-8738-104635f60336</ID>
+            <FunctionID>5f1f002e-d8a5-4f29-92bc-c9577b818ec2</FunctionID>
+            <Name>Run_Cond</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>0</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+        </Function>
+      </Policy>
+      <Policy>
+        <ID>7463D604-BE1A-4CC5-B091-34BD5CBCB655</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <ReferencePolID />
+        <Name>MTR_STORE</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: store each iteration's results for marginal tax rate calculations]]></Comment>
+        <Order>5</Order>
+        <Switch>on</Switch>
+        <Function>
+          <ID>988CFC02-2ECD-46C5-8275-EC684E295297</ID>
+          <PolicyID>7463D604-BE1A-4CC5-B091-34BD5CBCB655</PolicyID>
+          <Name>Store</Name>
+          <Comment><![CDATA[STORE the results of the primary loop]]></Comment>
+          <Order>1</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>CA0D9599-102B-475B-A90C-836C6B94F699</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[only the results of baseline tax-benefit calculations]]></Comment>
+            <Value><![CDATA[{loopcount_base=1}]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>CB891CB7-F863-4414-BB78-D65031B8E9A9</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>postloop</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[base]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>0C9D9547-1B77-443B-88DE-05F31E5B5D4E</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[ils_dispy and its components are stored as x_base1]]></Comment>
+            <Value><![CDATA[ils_dispy]]></Value>
+            <Order>3</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>35871989-C133-42CE-B64D-63157D3A54CB</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_earns]]></Value>
+            <Order>4</Order>
+            <ValueType>incomelist</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>A4B9099B-E30D-4072-A075-309DA511A7F2</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_ben]]></Value>
+            <Order>5</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2D091CDF-2C53-40B7-872F-DF231F8903CE</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_pen]]></Value>
+            <Order>6</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>067CAF36-C549-42FD-9CD3-51440112FAEF</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_benmt]]></Value>
+            <Order>7</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2234BB1F-EFFF-4DA4-BE87-145ADDB9217C</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[change income concepts if required]]></Comment>
+            <Value><![CDATA[ils_bennt]]></Value>
+            <Order>8</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>DDCE079D-F914-480B-8FDC-15E49A3F9CEA</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_tax]]></Value>
+            <Order>9</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>B0660DA2-DAA3-4D5B-98A3-A466AD685391</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_sicee]]></Value>
+            <Order>10</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C3A615A8-A9D2-4CAA-9BDC-D6B00BAD583A</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_sicse]]></Value>
+            <Order>11</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C43C2158-92C8-4DC3-83B6-E33A73B13D98</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>12</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>E777E08F-1FB3-4FDD-B4B8-0574A9BE3048</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[PL: yem; FI: total self-employment income]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>13</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>B0B33361-EBCF-4810-B23A-2B348658ADCB</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[SK: gross profit]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>14</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2C99CC23-48A6-4FF0-9F4E-836AE52C154C</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[FR: total earnings]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>15</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>9E3CAF07-48FB-4326-8595-3CE12CDF7916</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>16</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>B3C9B837-C714-4813-A63E-4EAB5425EDA0</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>17</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>3EEF4AB5-C3E5-438A-A644-4983369BB96A</ID>
+            <FunctionID>988CFC02-2ECD-46C5-8275-EC684E295297</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>18</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>09AAA3A4-97C9-4AE2-9350-4480F570A7E8</ID>
+          <PolicyID>7463D604-BE1A-4CC5-B091-34BD5CBCB655</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[technical step]]></Comment>
+          <Order>2</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>E4B5FB61-B515-4D6E-B365-81AA8B7DA304</ID>
+            <FunctionID>09AAA3A4-97C9-4AE2-9350-4480F570A7E8</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[carry out any arithmetic operation using the newly defined HH unit;]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>15BA984B-9F92-46DB-9107-4C369CCBEFE9</ID>
+            <FunctionID>09AAA3A4-97C9-4AE2-9350-4480F570A7E8</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[this triggers the HH unit to be constructed (i.e. 'activated') which is]]></Comment>
+            <Value><![CDATA[stm01_s]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>A7598676-B785-4C6D-A75E-240E9AE55022</ID>
+            <FunctionID>09AAA3A4-97C9-4AE2-9350-4480F570A7E8</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[necessary for the level parameter of func_store (see next function)]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</ID>
+          <PolicyID>7463D604-BE1A-4CC5-B091-34BD5CBCB655</PolicyID>
+          <Name>Store</Name>
+          <Comment><![CDATA[STORE the results of the secondary loop (mostly at the hh level)]]></Comment>
+          <Order>3</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>16E0972C-83BA-4BF8-BE2A-41FAE88BC6E8</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>run_cond</Name>
+            <Comment><![CDATA[i.e. calculations with increased income:]]></Comment>
+            <Value><![CDATA[{loopcount_base=2}]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>ABCE4276-2649-4A3F-9007-78BD7E415C71</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>postloop</Name>
+            <Comment><![CDATA[(there needs to be 1 storage variable per person with positive ils_earns)]]></Comment>
+            <Value><![CDATA[mtr]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>53323DE5-78B2-49C0-8A8C-D077743FD6A2</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[store after tax income in ils_dispy_unit1, ils_dispy_unit2, etc.]]></Comment>
+            <Value><![CDATA[ils_dispy]]></Value>
+            <Order>3</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>D996512E-6912-4487-BEF3-433E36505F20</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_earns]]></Value>
+            <Order>4</Order>
+            <ValueType>incomelist</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>718FBF31-17BE-4A77-99C3-A9085D28613B</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_ben]]></Value>
+            <Order>5</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F12AD2B2-4FB7-4585-803B-764F8D3B7789</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_pen]]></Value>
+            <Order>6</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>45D7A3C1-342D-41D2-BA85-7AD638B9039B</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_benmt]]></Value>
+            <Order>7</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>707E4132-CA04-4799-95FE-49EAA9F57BE0</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_bennt]]></Value>
+            <Order>8</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>56A8EA3A-137A-4AC1-9345-7F3A6488475E</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_tax]]></Value>
+            <Order>9</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>828CAC45-1AF5-4DB9-8026-9023A9A9DC71</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_sicee]]></Value>
+            <Order>10</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>54B9F7D0-98DD-4DDA-A731-E2FC77BAFF4A</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[change income concepts if required]]></Comment>
+            <Value><![CDATA[ils_sicse]]></Value>
+            <Order>11</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F185F25C-4DE1-4895-BC25-8377444D7FD4</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>12</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>4907CEF5-FF47-41D7-8455-41D590A098F6</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>13</Order>
+            <ValueType>variable</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>CB80B8E5-F59E-4A0A-818C-F7E5F3E5EEBA</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>14</Order>
+            <ValueType>variable</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>7ABE5D19-22FC-486F-8186-4B3E81D4A447</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>15</Order>
+            <ValueType>variable</ValueType>
+            <Group>3</Group>
+          </Parameter>
+          <Parameter>
+            <ID>9C69E182-C06B-46C6-9E9D-6F26E7B0F9A4</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>16</Order>
+            <ValueType>variable</ValueType>
+            <Group>4</Group>
+          </Parameter>
+          <Parameter>
+            <ID>C3B81D78-CD47-40A3-9C27-C03132510D5A</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>17</Order>
+            <ValueType>variable</ValueType>
+            <Group>5</Group>
+          </Parameter>
+          <Parameter>
+            <ID>8AD21876-994D-4202-90F6-A10F1B0DA2BF</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>18</Order>
+            <ValueType>variable</ValueType>
+            <Group>6</Group>
+          </Parameter>
+          <Parameter>
+            <ID>2DB9ACD0-B5F1-4C85-9D1C-DBF26BCD3803</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>19</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>414D4A87-7ED3-45E4-B6F4-D30E07CD42B0</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>65</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>48A05037-0690-47D9-9F21-55FF01D01B16</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>il_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>66</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>521E0C16-FDEE-4D30-A80F-20EDA6EC0B32</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>67</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>31C2CD6F-0167-447F-85B8-B3AA96B4208B</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>68</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>08B372D6-30C2-472D-A586-683BC792F42F</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>69</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>3</Group>
+          </Parameter>
+          <Parameter>
+            <ID>BB49AA04-B23C-4536-983E-B544A7721A97</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>70</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>4</Group>
+          </Parameter>
+          <Parameter>
+            <ID>4EDCB01C-6FCF-4367-9752-3B872EAF136F</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>71</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>5</Group>
+          </Parameter>
+          <Parameter>
+            <ID>E1C31A8D-0E43-414B-85D0-C13FDF3725A1</ID>
+            <FunctionID>E58A3D9A-860C-49AD-B315-D89D33A3E2DF</FunctionID>
+            <Name>var_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>72</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>6</Group>
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>CBC22642-FFEF-4BF6-81EA-EC729789D32C</ID>
+          <PolicyID>7463D604-BE1A-4CC5-B091-34BD5CBCB655</PolicyID>
+          <Name>Restore</Name>
+          <Comment><![CDATA[]]></Comment>
+          <Order>4</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>83BC70A3-D4BF-4023-BD92-71D9BDB607B7</ID>
+            <FunctionID>CBC22642-FFEF-4BF6-81EA-EC729789D32C</FunctionID>
+            <Name>postfix</Name>
+            <Comment><![CDATA[restore original income (ils_earns) at the beginning of each iteration …]]></Comment>
+            <Value><![CDATA[backup]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+      </Policy>
+      <Policy>
+        <ID>2955459D-3588-476A-8E92-041A847F9A10</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <ReferencePolID />
+        <Name>MTR_CALC</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: calculation of marginal tax rates]]></Comment>
+        <Order>6</Order>
+        <Switch>on</Switch>
+        <Function>
+          <ID>8D47180A-E915-4C61-8E4D-64B17FD4A756</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>DefVar</Name>
+          <Comment><![CDATA[define new variables]]></Comment>
+          <Order>1</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>75E72A76-E2C4-49D9-86B0-978CB58D0EA3</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>ils_earns_diff</Name>
+            <Comment><![CDATA[marginal tax rate (in percent)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>0</Order>
+            <ValueType>formula</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>6386659A-5981-41B2-8C24-A28E2308672A</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc</Name>
+            <Comment><![CDATA[increase of earnings (at the individual level)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>1</Order>
+            <ValueType>formula</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>36974914-FEFD-4ACE-965F-1A966F6D61F5</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_pen</Name>
+            <Comment><![CDATA[benefit component of marginal tax rate (in percent)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group>3</Group>
+          </Parameter>
+          <Parameter>
+            <ID>1C6400FC-FF68-4B3A-BFC6-78B9B35DE585</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_benmt</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>3</Order>
+            <ValueType>formula</ValueType>
+            <Group>4</Group>
+          </Parameter>
+          <Parameter>
+            <ID>D7335CA1-5099-4031-BF10-73F68E76DE38</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_bennt</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>4</Order>
+            <ValueType>formula</ValueType>
+            <Group>5</Group>
+          </Parameter>
+          <Parameter>
+            <ID>F52CCD7D-44DA-4E87-9EF5-24432C9624E3</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_tax</Name>
+            <Comment><![CDATA[tax component of marginal tax rate (in percent)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>5</Order>
+            <ValueType>formula</ValueType>
+            <Group>6</Group>
+          </Parameter>
+          <Parameter>
+            <ID>C56EA003-D4D5-4329-BB69-E3125ABAADEE</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_sicee</Name>
+            <Comment><![CDATA[employee sic component of marginal tax rate (in percent)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>6</Order>
+            <ValueType>formula</ValueType>
+            <Group>7</Group>
+          </Parameter>
+          <Parameter>
+            <ID>D8E793A5-41E3-4DB8-8AC1-18D3EA522364</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>mtrpc_sicse</Name>
+            <Comment><![CDATA[self-employed sic component of marginal tax rate (in percent)]]></Comment>
+            <Value><![CDATA[0]]></Value>
+            <Order>7</Order>
+            <ValueType>formula</ValueType>
+            <Group>8</Group>
+          </Parameter>
+          <Parameter>
+            <ID>209D7903-0474-47BF-B013-D05C5625DE64</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>8</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>8868F33E-623E-4ED7-A23D-0A4C8F806926</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>10</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>3</Group>
+          </Parameter>
+          <Parameter>
+            <ID>1273816C-7630-41CC-92B7-7B8A0F0F587E</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>11</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>4</Group>
+          </Parameter>
+          <Parameter>
+            <ID>79E270E0-C377-4903-9203-3F63FD4E4537</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>12</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>5</Group>
+          </Parameter>
+          <Parameter>
+            <ID>2F59AAB6-260B-413E-9979-D8D999D14A79</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>13</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>6</Group>
+          </Parameter>
+          <Parameter>
+            <ID>7970795D-D999-4A90-9A65-03F2F69747A8</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>14</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>7</Group>
+          </Parameter>
+          <Parameter>
+            <ID>5052AE98-5EA2-48C2-86D5-527C95173D1A</ID>
+            <FunctionID>8D47180A-E915-4C61-8E4D-64B17FD4A756</FunctionID>
+            <Name>var_monetary</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[no]]></Value>
+            <Order>15</Order>
+            <ValueType>yes/no</ValueType>
+            <Group>8</Group>
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>BD46B677-66EE-4368-B31F-57429F2ECECE</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>Elig</Name>
+          <Comment><![CDATA[define eligible persons to calculate MTR]]></Comment>
+          <Order>2</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>F720F519-837C-484C-838E-89A4D150D68C</ID>
+            <FunctionID>BD46B677-66EE-4368-B31F-57429F2ECECE</FunctionID>
+            <Name>elig_cond</Name>
+            <Comment><![CDATA[i.e. a person for whom the unit loop was run]]></Comment>
+            <Value><![CDATA[{IsUlElig_mtr}]]></Value>
+            <Order>1</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>08054EAD-2FA8-4F7B-9CBC-95229719E16E</ID>
+            <FunctionID>BD46B677-66EE-4368-B31F-57429F2ECECE</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>2</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>775ACBEF-3F85-4883-A180-3616E40304C2</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate change in earnings]]></Comment>
+          <Order>3</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>2979CA04-45A1-4BA4-9EBA-3E4BD2B47794</ID>
+            <FunctionID>775ACBEF-3F85-4883-A180-3616E40304C2</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>CAA295CD-32D7-44C7-BA23-21478A65E496</ID>
+            <FunctionID>775ACBEF-3F85-4883-A180-3616E40304C2</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_earns from both loops is stored at IND level)]]></Comment>
+            <Value><![CDATA[ils_earns_mtr - ils_earns_base1]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C36383DE-A8D3-44BB-9090-903AA338B0E1</ID>
+            <FunctionID>775ACBEF-3F85-4883-A180-3616E40304C2</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_earns_diff]]></Value>
+            <Order>3</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>05B4FC7C-C998-49FD-9E38-245A9F692DFD</ID>
+            <FunctionID>775ACBEF-3F85-4883-A180-3616E40304C2</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>4</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>4429D819-92C6-4F9F-8928-A66D21F860A0</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate MTR (in percentage terms)]]></Comment>
+          <Order>4</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>2A049071-8D03-44C3-B913-70BCFEBB1F7F</ID>
+            <FunctionID>4429D819-92C6-4F9F-8928-A66D21F860A0</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>48BF5180-8ED5-4D0B-B209-759C34588BDF</ID>
+            <FunctionID>4429D819-92C6-4F9F-8928-A66D21F860A0</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_dispy_mtr is stored at HH level, ils_dispy_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(1 - (ils_dispy_mtr - ils_dispy_base1#1) / ils_earns_diff) * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>17AAFB19-3E73-4274-94FE-26021FD6F677</ID>
+            <FunctionID>4429D819-92C6-4F9F-8928-A66D21F860A0</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>92AA60B8-B208-4D6E-837E-2C0CAFD2D983</ID>
+            <FunctionID>4429D819-92C6-4F9F-8928-A66D21F860A0</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>B01B8CC2-E152-43F1-9874-C0045EEEFB5D</ID>
+            <FunctionID>4429D819-92C6-4F9F-8928-A66D21F860A0</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: public pensions]]></Comment>
+          <Order>5</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>70253A65-9897-4CFF-8872-DF0F05A3B133</ID>
+            <FunctionID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2AE74CEC-AD6B-4BF8-9F66-A77CF1F7E2B5</ID>
+            <FunctionID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_pen_mtr is stored at HH level, ils_pen_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_pen_base1#1 - ils_pen_mtr) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>28F87054-1D70-4A94-98A6-D7873D8AC2B5</ID>
+            <FunctionID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>B82AB375-35EB-41DB-A78E-C84FDB7F775A</ID>
+            <FunctionID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_pen]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>37570E2A-6925-48F3-8206-7D03DCBB3A44</ID>
+            <FunctionID>3EDE86A7-AE54-41EB-A121-ACFE755A275A</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: means-tested benefits]]></Comment>
+          <Order>6</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>56E07A28-13C3-4468-950A-92682DB25010</ID>
+            <FunctionID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>D795F76C-0C34-4B7C-8F5B-DCD89694E525</ID>
+            <FunctionID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_benmt_mtr is stored at HH level, ils_benmt_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_benmt_base1#1 - ils_benmt_mtr) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>FBB14F06-8AD4-429B-B800-B024C1892896</ID>
+            <FunctionID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>621B31F6-0449-469E-8032-7C54AA1C8CF1</ID>
+            <FunctionID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_benmt]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>AC718ED2-8392-434D-AB6E-2EFB99A7F0EC</ID>
+            <FunctionID>4DFCEEC3-AF2D-4779-BC85-DD8274777BC5</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: non means-tested benefits]]></Comment>
+          <Order>7</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>1541C66E-4EE8-4F5E-A44D-84682353729C</ID>
+            <FunctionID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>5E8A4229-4200-4D1A-A64D-31F7A91AD246</ID>
+            <FunctionID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_bennt_mtr is stored at HH level, ils_bennt_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_bennt_base1#1 - ils_bennt_mtr) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>5530F524-41D9-4B3A-AE22-474FA2AEE215</ID>
+            <FunctionID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>DEEF7B0B-36B4-4679-97E3-9DADC3014176</ID>
+            <FunctionID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_bennt]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>D002BDC2-FEE4-415F-AF9E-9A34B6585DC1</ID>
+            <FunctionID>20C65CC5-44F7-4082-B06D-90D4022DE1D1</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: taxes]]></Comment>
+          <Order>8</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>11DF16D5-3207-4D48-A4D7-C18BD0131BCC</ID>
+            <FunctionID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>4571B1A1-9482-4D46-9C9B-EAF24F31A81B</ID>
+            <FunctionID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_tax_mtr is stored at HH level, ils_tax_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_tax_mtr - ils_tax_base1#1) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>211C51FA-3EDC-4A64-A2B0-A782466B20DC</ID>
+            <FunctionID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>079981F6-0BE0-4B58-8B51-661D19D01B39</ID>
+            <FunctionID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_tax]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>83610CD6-90B4-4E16-AB92-4218D1C24EFA</ID>
+            <FunctionID>7AD19BE6-AD1D-43D5-A93D-2A8BDEE4661A</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: employee SIC]]></Comment>
+          <Order>9</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>2BCFBB2F-E188-467E-B379-CA882DBB00ED</ID>
+            <FunctionID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>94469D2F-C258-493E-9FD5-4D1D6258B13E</ID>
+            <FunctionID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_sicee_mtr is stored at HH level, ils_sicee_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_sicee_mtr - ils_sicee_base1#1) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>EB8C35EC-5D26-4F5A-B3F0-105CE1C93C06</ID>
+            <FunctionID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>4A36EDA6-D0AF-45F6-9823-B97BA4893C23</ID>
+            <FunctionID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_sicee]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>926FEC44-973F-4094-B801-15AC26B0A7D7</ID>
+            <FunctionID>EB441FE8-C9D0-4895-AA06-367EA92F5CF6</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>AEFC40AA-2486-421B-8898-C54C15A2A20C</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>ArithOp</Name>
+          <Comment><![CDATA[calculate the contribution by components: self-employed SIC]]></Comment>
+          <Order>10</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>8F64C724-668A-4AD8-9C00-6E97E8D2DA16</ID>
+            <FunctionID>AEFC40AA-2486-421B-8898-C54C15A2A20C</FunctionID>
+            <Name>who_must_be_elig</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[one]]></Value>
+            <Order>1</Order>
+            <ValueType>categorical</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F11F90A2-6543-4CCC-BB51-68545F6C9CE5</ID>
+            <FunctionID>AEFC40AA-2486-421B-8898-C54C15A2A20C</FunctionID>
+            <Name>formula</Name>
+            <Comment><![CDATA[(note ils_sicse_mtr is stored at HH level, ils_sicse_base1 at IND level)]]></Comment>
+            <Value><![CDATA[(ils_sicse_mtr - ils_sicse_base1#1) / ils_earns_diff * 100]]></Value>
+            <Order>2</Order>
+            <ValueType>formula</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>2CF68D1F-52A1-4136-9C89-4A751029522C</ID>
+            <FunctionID>AEFC40AA-2486-421B-8898-C54C15A2A20C</FunctionID>
+            <Name>#_level</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_household_mtr]]></Value>
+            <Order>3</Order>
+            <ValueType>taxunit</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>7DF02F84-D8BA-4263-BDDC-EB181D0921EF</ID>
+            <FunctionID>AEFC40AA-2486-421B-8898-C54C15A2A20C</FunctionID>
+            <Name>output_var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtrpc_sicse]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>3B47E55E-201F-4C9F-8952-C4F93750B4EA</ID>
+            <FunctionID>AEFC40AA-2486-421B-8898-C54C15A2A20C</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>5</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>AB091185-35B3-4F10-B94B-1F14381E4C6A</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>Restore</Name>
+          <Comment><![CDATA[RESTORE results of baseline tax-benefit calculations]]></Comment>
+          <Order>12</Order>
+          <Switch>off</Switch>
+          <Parameter>
+            <ID>DC3264AD-CCD0-4B82-A7B5-B1349F1460D4</ID>
+            <FunctionID>AB091185-35B3-4F10-B94B-1F14381E4C6A</FunctionID>
+            <Name>postloop</Name>
+            <Comment><![CDATA[this is switched off by default as baseline results are outputted in a separate file]]></Comment>
+            <Value><![CDATA[base]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>7D260FB3-5C13-4FF0-941B-F283EE4986A8</ID>
+            <FunctionID>AB091185-35B3-4F10-B94B-1F14381E4C6A</FunctionID>
+            <Name>iteration</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[1]]></Value>
+            <Order>2</Order>
+            <ValueType>amount</ValueType>
+            <Group />
+          </Parameter>
+        </Function>
+        <Function>
+          <ID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</ID>
+          <PolicyID>2955459D-3588-476A-8E92-041A847F9A10</PolicyID>
+          <Name>DefOutput</Name>
+          <Comment><![CDATA[DEFINE output for marginal tax rate calculations]]></Comment>
+          <Order>13</Order>
+          <Switch>on</Switch>
+          <Parameter>
+            <ID>9CA6DCDA-EED7-4C71-9027-697B168A2F1E</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>file</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[=sys=_mtr]]></Value>
+            <Order>0</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>0CE3BDBE-DA4E-4F7A-8CC9-669FEAD31774</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[idhh]]></Value>
+            <Order>1</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>51A6F1E0-4DF8-4E8F-BEFE-8ECBC33FFF37</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[idperson]]></Value>
+            <Order>2</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>E49E9F6D-8568-41D3-9DD2-CE57CE71E142</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>4</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>8D2C45EC-CAB1-4906-8938-AD0AA56846A5</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>5</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C2DF750D-6E79-4160-ACCE-78AAB37A36C4</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>6</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>3256FBB0-9FDA-43A3-90A8-D1C282D80F27</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>7</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>999F1AC3-BA54-45C3-8207-FFFA6402AE6C</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>8</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>5713E003-2FF5-4CA7-8EBA-92A1A46B2867</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>9</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>C18EF34C-ED97-4752-8036-779300DE632E</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>var</Name>
+            <Comment><![CDATA[lim01]]></Comment>
+            <Value><![CDATA[n/a]]></Value>
+            <Order>10</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>9A501744-C947-43BE-B55E-07DBB4A17C5D</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>il</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[ils_earns_backup]]></Value>
+            <Order>11</Order>
+            <ValueType>incomelist</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>3A2FB7EB-BEBC-4DB7-9223-70CC4D4711DA</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>ilgroup</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[*base1]]></Value>
+            <Order>12</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>38A676D4-0302-4F2E-95C5-491BCA1FF75D</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>vargroup</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[mtr*]]></Value>
+            <Order>13</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>55395AAC-5539-4175-9411-51BDDE943E81</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>vargroup</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[*mtr]]></Value>
+            <Order>14</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>F084DD61-4141-47DA-9962-FA67972D9AB1</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>vargroup</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[*diff]]></Value>
+            <Order>15</Order>
+            <ValueType>string</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>6459FF97-223D-4A77-9285-D42154422B1A</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>replace_void_by</Name>
+            <Comment><![CDATA[replace missing (i.e. void) values]]></Comment>
+            <Value><![CDATA[9999999]]></Value>
+            <Order>17</Order>
+            <ValueType>amount</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>5C1DB2F3-2250-46D1-B47F-A0176B0FFF74</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>nDecimals</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[2]]></Value>
+            <Order>18</Order>
+            <ValueType>amount</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>6B37D60A-CF45-4AAE-AA17-E7569BA2FEFE</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>TAX_UNIT</Name>
+            <Comment><![CDATA[]]></Comment>
+            <Value><![CDATA[tu_individual_=cc=]]></Value>
+            <Order>19</Order>
+            <ValueType>taxunit</ValueType>
+            <Group />
+          </Parameter>
+          <Parameter>
+            <ID>ba143d0b-2907-4b42-a7f9-bc79caca7180</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>Var</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[dwt]]></Value>
+            <Order>3</Order>
+            <ValueType>variable</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>1dfbca61-ac18-48e8-af33-ac0275e34e17</ID>
+            <FunctionID>01684E0D-9C8A-4FE3-8BEF-64423983BC4B</FunctionID>
+            <Name>VarGroup</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[lim*]]></Value>
+            <Order>16</Order>
+            <ValueType>string</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+        </Function>
+      </Policy>
+      <Policy>
+        <ID>197e5e96-83a9-43de-b334-31855c95d926</ID>
+        <SystemID>6D27B2AB-1F9D-4220-B937-03E6A74515CD</SystemID>
+        <Name>MTR_SWITCH</Name>
+        <Type>def</Type>
+        <Comment><![CDATA[DEF: preparations for marginal tax rate calculations]]></Comment>
+        <PrivateComment />
+        <Order>2</Order>
+        <Switch>on</Switch>
+        <Private>no</Private>
+        <Function>
+          <ID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</ID>
+          <PolicyID>197e5e96-83a9-43de-b334-31855c95d926</PolicyID>
+          <Name>ChangeParam</Name>
+          <Comment><![CDATA[]]></Comment>
+          <PrivateComment />
+          <Order>1</Order>
+          <Switch>n/a</Switch>
+          <Parameter>
+            <ID>4af90220-eac4-4ece-9391-56c530fb676e</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>Param_Id</Name>
+            <Comment><![CDATA[BE, EE, EL, FR, IE, RO, UK, FI: use full take-up assumption]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>2</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>542ad8b0-7bc0-45d3-98b2-b1e28b836ec8</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>Param_CondVal</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>3</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+          </Parameter>
+          <Parameter>
+            <ID>b8b7afd4-b4c8-4024-8a4a-870718843269</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>Param_CondVal</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>5</Order>
+            <ValueType>string</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>7547cc54-a60b-43fd-bd12-15897e3a7651</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>Param_Id</Name>
+            <Comment><![CDATA[BG, EL: use full tax compliance assumption]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>4</Order>
+            <ValueType>string</ValueType>
+            <Group>2</Group>
+          </Parameter>
+          <Parameter>
+            <ID>abf0e84e-81be-4eca-b879-5331626b60b3</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>#_DataBasename</Name>
+            <Comment><![CDATA[]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>1</Order>
+            <ValueType>string</ValueType>
+            <Group>1</Group>
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+          <Parameter>
+            <ID>80356c08-0584-42e4-937c-ad82ffcab104</ID>
+            <FunctionID>81c0a420-c4bd-44cf-b059-4d6184d6fffe</FunctionID>
+            <Name>Run_Cond</Name>
+            <Comment><![CDATA[For LV switch off BTA_lv only for datasets collected in2010 or later]]></Comment>
+            <PrivateComment />
+            <Value><![CDATA[n/a]]></Value>
+            <Order>0</Order>
+            <ValueType>condition</ValueType>
+            <Group />
+            <Color>-1</Color>
+            <Private />
+          </Parameter>
+        </Function>
+      </Policy>
+    </System>
+  </Country>
+</CountryConfig>

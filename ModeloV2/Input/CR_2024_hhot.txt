@@ -1,0 +1,5 @@
+sft_h	sid_h	idhh	idperson	dwt	dgn	dag	yem	yse	poa	idfather	idmother	idpartner	amrtn	dec	deh	dms	les	lhw	liwwh	xhcrt	xhcot	yempv
+prueba_1	1896969760	1	101	1	1	30	1000000	0	0	0	0	102	2	0	5	2	3	40	0	0	0	0
+prueba_1	1896969760	1	102	1	0	35	1000000	0	0	0	0	101	2	0	5	2	3	30	0	0	0	0
+prueba_1	1896969760	1	103	1	1	0	0	0	0	101	102	0	2	3	2	1	7	0	0	0	0	0
+prueba_1	1896969760	1	104	1	0	0	0	0	0	101	102	0	2	2	1	1	7	0	0	0	0	0

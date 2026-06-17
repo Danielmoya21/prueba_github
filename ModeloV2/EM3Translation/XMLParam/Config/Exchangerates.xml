@@ -1,0 +1,27 @@
+﻿<RootElement>
+  <EXRATEs>
+    <EXRATE>
+      <Country>EC</Country>
+      <June30>1</June30>
+      <YearAverage>1</YearAverage>
+      <FirstSemester>-1</FirstSemester>
+      <SecondSemester>-1</SecondSemester>
+      <Default>June 30</Default>
+      <SysName>ec_2022</SysName>
+      <SysName>ec_2021</SysName>
+      <SysName>ec_2020</SysName>
+      <SysName>ec_2019</SysName>
+      <SysName>ec_2018</SysName>
+      <SysName>ec_2017</SysName>
+      <SysName>ec_2016</SysName>
+      <SysName>ec_2015</SysName>
+      <SysName>ec_2014</SysName>
+      <SysName>ec_2013</SysName>
+      <SysName>ec_2012</SysName>
+      <SysName>ec_2011</SysName>
+      <SysName>ec_2008</SysName>
+      <SysName>ec_2007</SysName>
+      <SysName>ec_2003</SysName>
+    </EXRATE>
+  </EXRATEs>
+</RootElement>

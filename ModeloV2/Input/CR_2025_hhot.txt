@@ -1,0 +1,5 @@
+sft_h	sid_h	idhh	idperson	dwt	dgn	dag	yem	yse	poa	idfather	idmother	idpartner	amrtn	dec	deh	dms	les	lhw	liwwh	xhcrt	xhcot	yempv	afc	amrrm
+2earnerC2CU	1525829658	1	101	1	0	40	0	0	0	0	0	102	3	0	3	2	5	0	200	155963	0	779815	0	3
+2earnerC2CU	1525829658	1	102	1	1	40	779815	0	0	0	0	101	3	0	3	2	3	40	200	0	0	0	0	3
+2earnerC2CU	1525829658	1	103	1	1	4	0	0	0	102	101	0	3	1	0	1	0	0	0	0	0	0	0	3
+2earnerC2CU	1525829658	1	104	1	0	6	0	0	0	102	101	0	3	2	0	1	6	0	0	0	0	0	0	3

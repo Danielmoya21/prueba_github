@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?>
+<EMConfig>
+  <ERRLOG_FILE>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\output\202606021136_errlog.txt</ERRLOG_FILE>
+  <LOG_WARNINGS>yes</LOG_WARNINGS>
+  <EMVERSION>modelov2</EMVERSION>
+  <UIVERSION>3.8.3</UIVERSION>
+  <PARAMPATH>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\XMLParam\Countries\CR\</PARAMPATH>
+  <CONFIGPATH>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\XMLParam\Config\</CONFIGPATH>
+  <OUTPUTPATH>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\output\</OUTPUTPATH>
+  <DATAPATH>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\input\</DATAPATH>
+  <EMCONTENTPATH>c:\users\dmoya\onedrive\desktop\ucr\investigaciones\crimod\modelos_crimod\modelov2\</EMCONTENTPATH>
+  <HEADER_DATE>202606021136</HEADER_DATE>
+  <OUTFILE_DATE>-</OUTFILE_DATE>
+  <LOG_RUNTIME>no</LOG_RUNTIME>
+  <DECSIGN_PARAM>.</DECSIGN_PARAM>
+  <STARTHH>-1</STARTHH>
+  <LASTHH>-1</LASTHH>
+  <COUNTRY_FILE>CR.xml</COUNTRY_FILE>
+  <DATACONFIG_FILE>CR_DataConfig.xml</DATACONFIG_FILE>
+  <DATASET_ID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DATASET_ID>
+  <SYSTEM_ID>4e3e1873-cac7-4452-a280-e28ac76e5090</SYSTEM_ID>
+  <LAST_RUN>yes</LAST_RUN>
+</EMConfig>

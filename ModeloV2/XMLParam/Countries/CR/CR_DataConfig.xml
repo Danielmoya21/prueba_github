@@ -1,0 +1,872 @@
+﻿<DataConfig xmlns="http://euromod.com/DataConfig.xsd">
+  <DataBase>
+    <ID>54f33375-5282-4c39-b87b-75d79a9e838e</ID>
+    <Name>cr_2022_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2022</YearCollection>
+    <YearInc>2022</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>54f33375-5282-4c39-b87b-75d79a9e838e</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>0b32f135-7054-40f6-aea9-f2894ff4a705</ID>
+    <Name>cr_2019_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2019</YearCollection>
+    <YearInc>2019</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>0b32f135-7054-40f6-aea9-f2894ff4a705</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</ID>
+    <Name>cr_2018_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2018</YearCollection>
+    <YearInc>2018</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>75af2e0f-7bfc-43b2-a5ab-1fdc1e721967</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>c22725bd-c620-4325-8865-22a73fe3b367</ID>
+    <Name>cr_2020_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2020</YearCollection>
+    <YearInc>2020</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>c22725bd-c620-4325-8865-22a73fe3b367</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</ID>
+    <Name>cr_2021_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2021</YearCollection>
+    <YearInc>2021</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>627b9c97-bb72-4ea2-89cc-f4a553c13c52</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</ID>
+    <Name>cr_2023_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2023</YearCollection>
+    <YearInc>2023</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>9d5b9351-4fa5-4f9a-a5bb-5b2f2e00f368</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>78969037-c2a8-46ab-a6b7-42358d1a17ca</ID>
+    <Name>cr_2024_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2024</YearCollection>
+    <YearInc>2024</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>78969037-c2a8-46ab-a6b7-42358d1a17ca</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</ID>
+    <Name>cr_2018_a2</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2018</YearCollection>
+    <YearInc>2018</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>b794ab33-5b49-412c-af4a-2fb10dcac8cd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</ID>
+    <Name>cr_2025_a1</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2025</YearCollection>
+    <YearInc>2025</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>yes</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>3aeb12d3-7b30-4c9a-8fe7-c199bfad24dd</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+  <DataBase>
+    <ID>89fe3717-d449-49b8-980b-63a60d56e6d7</ID>
+    <Name>cr_2024_a2</Name>
+    <Comment><![CDATA[]]></Comment>
+    <YearCollection>2024</YearCollection>
+    <YearInc>2024</YearInc>
+    <Currency>national</Currency>
+    <FilePath />
+    <DecimalSign>,</DecimalSign>
+    <Private>no</Private>
+    <UseCommonDefault>no</UseCommonDefault>
+    <ReadXVariables>yes</ReadXVariables>
+    <ListStringOutVar />
+    <CoicopVersion>2018</CoicopVersion>
+    <DBSystemConfig>
+      <SystemID>8085c5bb-3160-45d2-906e-111cdee5bab4</SystemID>
+      <SystemName>CR_2024</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>b529fb11-aa82-49ae-8fcc-fcc3fb4066e0</SystemID>
+      <SystemName>CR_2018</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>bfc180f1-698b-4048-a6d3-f6626c37527c</SystemID>
+      <SystemName>CR_2019</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>8724186e-d7df-47b9-9af4-28e40eecba70</SystemID>
+      <SystemName>CR_2020</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>483a0f9d-86fc-45e2-a380-34b2a4d21262</SystemID>
+      <SystemName>CR_2021</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>a650ef52-79d3-4cbe-bb9f-8ef63e1d0fd5</SystemID>
+      <SystemName>CR_2022</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>6982a940-4a08-4b41-9b3b-ceb3496f829c</SystemID>
+      <SystemName>CR_2023</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+    <DBSystemConfig>
+      <SystemID>4e3e1873-cac7-4452-a280-e28ac76e5090</SystemID>
+      <SystemName>CR_2025</SystemName>
+      <DataBaseID>89fe3717-d449-49b8-980b-63a60d56e6d7</DataBaseID>
+      <UseDefault />
+      <UseCommonDefault>no</UseCommonDefault>
+      <Uprate />
+      <BestMatch>no</BestMatch>
+    </DBSystemConfig>
+  </DataBase>
+</DataConfig>

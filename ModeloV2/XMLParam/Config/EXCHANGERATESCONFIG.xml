@@ -1,0 +1,11 @@
+﻿<ExchangeRatesConfig xmlns="http://tempuri.org/ExchangeRatesConfig.xsd">
+  <ExchangeRates>
+    <Country>EC</Country>
+    <June30>1</June30>
+    <YearAverage>1</YearAverage>
+    <FirstSemester>-1</FirstSemester>
+    <SecondSemester>-1</SecondSemester>
+    <Default>June 30</Default>
+    <ValidFor>ec_2022, ec_2021, ec_2020, ec_2019, ec_2018, ec_2017, ec_2016, ec_2015, ec_2014, ec_2013, ec_2012, ec_2011, ec_2008, ec_2007, ec_2003</ValidFor>
+  </ExchangeRates>
+</ExchangeRatesConfig>
